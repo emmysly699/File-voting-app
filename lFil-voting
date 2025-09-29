@@ -1,0 +1,6 @@
+# Clone Zama starter template
+git clone https://github.com/zama-ai/fhevm-examples
+cd fhevm-examples
+
+# Install dependencies
+npm install
